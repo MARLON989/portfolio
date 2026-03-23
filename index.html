@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hubert Marlon</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Portfolio de<span style="color: #fff;"></span>Hubert</div>
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#profil">Profil & Compétences</a></li>
+                <li><a href="#experiences">Expériences</a></li>
+                <li><a href="#realisations">Réalisations</a></li>
+                <li><a href="#veille">Veille</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="accueil">
+        <h1>Bonjour, je suis <span class="text-glow">Hubert Marlon</span></h1>
+        <p class="subtitle">Étudiant en BTS SIO option SISR | Administrateur Systèmes & Réseaux</p>
+        <div>
+            <a href="chemin/vers/ton-cv.pdf" target="_blank" class="btn">Télécharger mon CV</a>
+        </div>
+    </section>
+
+    <section id="profil">
+        <h2>Mon Profil & Le BTS SIO</h2>
+        <p>Actuellement en formation BTS SIO (Services Informatiques aux Organisations) option SISR (Solutions d'Infrastructure, Systèmes et Réseaux), je me passionne pour la mise en place d'architectures sécurisées et l'administration de serveurs.</p>
+        <br>
+        <h3>Mes Compétences Techniques :</h3>
+        <br>
+        <div class="badges-container">
+            <span class="tech-badge">Windows Server / AD</span>
+            <span class="tech-badge">Debian / Ubuntu</span>
+            <span class="tech-badge">Cisco (Routage/Switching)</span>
+            <span class="tech-badge">pfSense</span>
+            <span class="tech-badge">Proxmox / VMware</span>
+            <span class="tech-badge">PowerShell</span>
+        </div>
+    </section>
+
+    <section id="experiences">
+        <h2>Expériences Professionnelles</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>Stage 2e année - [Nom Entreprise]</h3>
+                <p class="date-text">Janvier - Février 2026</p>
+                <br>
+                <p>Migration de l'infrastructure vers Proxmox et mise en place d'un pare-feu Stormshield.</p>
+            </div>
+            <div class="card">
+                <h3>Stage 1ère année - [Nom Entreprise]</h3>
+                <p class="date-text">Mai - Juin 2025</p>
+                <br>
+                <p>Support utilisateur niveau 1 et 2, brassage des baies, gestion des incidents via GLPI.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="realisations">
+        <h2>Réalisations (Épreuve E4)</h2>
+        <p>Voici les projets majeurs réalisés durant ma formation, en entreprise ou en atelier de professionnalisation.</p>
+        <div class="grid-container">
+            <div class="card">
+                <h3>Déploiement d'un domaine Active Directory</h3>
+                <p>Création d'une forêt, gestion des utilisateurs, mise en place de GPO pour restreindre l'accès aux panneaux de configuration.</p>
+                <br>
+                <span class="tech-badge">Windows Server 2022</span>
+                <span class="tech-badge">Hyper-V</span>
+            </div>
+            <div class="card">
+                <h3>Supervision Réseau avec Centreon</h3>
+                <p>Installation d'un serveur Linux, configuration de Centreon et ajout d'hôtes (switchs et serveurs) avec remontée d'alertes SNMP.</p>
+                <br>
+                <span class="tech-badge">Debian 12</span>
+                <span class="tech-badge">Centreon</span>
+                <span class="tech-badge">SNMP</span>
+            </div>
+        </div>
+        <br>
+        <a href="chemin/vers/ton-tableau-synthese.pdf" target="_blank" class="btn">Voir mon Tableau de Synthèse (PDF)</a>
+    </section>
+
+    <section id="veille">
+        <h2>Veille Technologique</h2>
+        <div class="card">
+            <h3>Thème : L'intégration de l'IA dans l'administration systèmes et la cybersécurité</h3>
+            <p style="margin-top: 1rem;">L'intelligence artificielle transforme le métier d'administrateur. Mon étude porte sur l'utilisation d'outils basés sur l'IA pour automatiser la détection des menaces et l'analyse de logs.</p>
+            <br>
+            <p><strong>Outils utilisés :</strong> Feedly, alertes ANSSI, HackerNews.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Vous souhaitez me contacter pour une opportunité ou échanger sur mon profil ?</p>
+        <br>
+        <ul>
+            <li>Email : <a href="mailto:ton.email@exemple.com" class="link-accent">ton.email@exemple.com</a></li>
+            <li>LinkedIn : <a href="https://linkedin.com/in/tonprofil" target="_blank" class="link-accent">Mon Profil LinkedIn</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>© 2026 - Portfolio créé par Hubert Marlon - 2026</p>
+    </footer>
+
+</body>
+</html>
